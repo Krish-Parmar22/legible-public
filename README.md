@@ -1,7 +1,8 @@
 # Legible
 
-<!-- VIDEO: link goes here -->
-**Demo video: coming soon.**
+[![Legible demo video](https://img.youtube.com/vi/FmQnL2u06YQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=FmQnL2u06YQ)
+
+**[Watch the demo video](https://www.youtube.com/watch?v=FmQnL2u06YQ)**
 
 **Your store has two kinds of visitors now: people and AI agents. Legible shows you how both of them see your store, fixes the page for both, and proves each fix before it goes live.**
 
