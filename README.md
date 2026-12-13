@@ -21,5 +21,6 @@ Whop tells a creator *where* buyers leave, not *why*. And more and more buyers a
 ## Built with
 
 - **Bilt:** built on the Bilt API (Bilt Checkout and the Bilt Member MCP) for paying with points and Bilt Cash.
-- **Whop:** our Whop MCP is hosted on **Netlify**, one per Whop store.
+- **Whop:** a Whop MCP for every Whop store.
+- **Netlify:** hosts all of it: every Whop MCP server, our website and the live demo.
 - **String:** our AI agents browse stores with String.
