@@ -17,3 +17,9 @@ Whop tells a creator *where* buyers leave, not *why*. And more and more buyers a
 4. **Ships it, with an undo.** The store owner clicks **Accept changes** and the fix goes live on their whop.site page. **Undo** and **Revert to** are one click each.
 5. **Makes the store agent-ready.** Every Whop store gets its own Whop MCP, so an agent can find plans and get a checkout in a couple of calls.
 6. **Lets the agent pay with Bilt.** The member's Bilt points and Bilt Cash come off the price, with an overdraft check first.
+
+## Built with
+
+- **Bilt:** built on the Bilt API (Bilt Checkout and the Bilt Member MCP) for paying with points and Bilt Cash.
+- **Whop:** our Whop MCP is hosted on **Netlify**, one per Whop store.
+- **String:** our AI agents browse stores with String.
