@@ -1,0 +1,43 @@
+{
+ "task_id": "designforge-pro/team-seats-year",
+ "store": "designforge-pro",
+ "fact_family": "seats",
+ "written": "2026-12-13 02:38",
+ "writer_model": "Qwen/Qwen2.5-32B-Instruct",
+ "failure_class": "Visitors who needed a plan that covers a certain number of team seats did not reach a checkout (tool_error x15) in 15 of 15 visits; the plan that fits them is Pro Annual.",
+ "writer_saw": {
+  "failure_class": "Visitors who needed a plan that covers a certain number of team seats did not reach a checkout (tool_error x15) in 15 of 15 visits; the plan that fits them is Pro Annual.",
+  "page_outline_chars": 1148,
+  "traces": 6,
+  "task_prompt": "never shown"
+ },
+ "page_sha256": "e37194067e137eca26a146e1fc68fe9fd81423ff574f65f71916b0d198bca16d",
+ "fix": [
+  {
+   "find": "Pro Annual\n$199/year",
+   "replace": "Pro Annual\n$199/year, includes 3 team seats",
+   "count": 0
+  }
+ ],
+ "control": [
+  {
+   "find": "Pro Annual\n$199/year",
+   "replace": "Pro Annual\n$199/year, includes monthly asset updates",
+   "count": 0
+  }
+ ],
+ "diagnosis": "Visitors fail because the number of team seats included in each plan is not immediately visible, leading to confusion.",
+ "why_visible_and_useful_to_people": "Adding the number of team seats directly under the plan price helps visitors quickly identify if the plan meets their needs.",
+ "attempts": 3,
+ "checks": {
+  "fix": [
+   "edit 0: find 'Pro Annual\\n$199/year' is not in the page HTML verbatim",
+   "edit 0: says $199 for Pro Monthly, which is not Pro Monthly's price"
+  ],
+  "control": [
+   "edit 0: find 'Pro Annual\\n$199/year' is not in the page HTML verbatim",
+   "edit 0: says $199 for Pro Monthly, which is not Pro Monthly's price"
+  ]
+ },
+ "accepted": false
+}

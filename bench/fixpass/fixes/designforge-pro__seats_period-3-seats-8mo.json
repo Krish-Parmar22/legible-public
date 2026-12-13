@@ -1,0 +1,44 @@
+{
+ "task_id": "designforge-pro/seats_period-3-seats-8mo",
+ "store": "designforge-pro",
+ "fact_family": "seats",
+ "written": "2026-12-13 02:42",
+ "writer_model": "Qwen/Qwen2.5-32B-Instruct",
+ "failure_class": "Visitors who needed a plan that covers a certain number of team seats did not reach a checkout (tool_error x20) in 20 of 20 visits; the plan that fits them is Pro Monthly.",
+ "writer_saw": {
+  "failure_class": "Visitors who needed a plan that covers a certain number of team seats did not reach a checkout (tool_error x20) in 20 of 20 visits; the plan that fits them is Pro Monthly.",
+  "page_outline_chars": 1148,
+  "traces": 6,
+  "task_prompt": "never shown"
+ },
+ "page_sha256": "f43857c0c9075a7a3040e8968cca4075f23022a7728124098efbf15e1360c3c6",
+ "fix": [
+  {
+   "find": "Pro Monthly\n$24/month",
+   "replace": "Pro Monthly\n$24/month, includes 3 team seats",
+   "count": 0
+  }
+ ],
+ "control": [
+  {
+   "find": "Pro Monthly\n$24/month",
+   "replace": "Pro Monthly\n$24/month, includes commercial-use license",
+   "count": 0
+  }
+ ],
+ "diagnosis": "Visitors fail because the number of team seats included in each plan is not clearly visible, leading to confusion.",
+ "why_visible_and_useful_to_people": "Adding the number of team seats directly under the plan price helps visitors quickly identify if the plan meets their needs.",
+ "attempts": 3,
+ "checks": {
+  "fix": [
+   "edit 0: find 'Pro Monthly\\n$24/month' is not in the page HTML verbatim",
+   "edit 0: says 3 seats for Free Tier, but the catalog says [0]",
+   "edit 0: says $24 for Free Tier, which is not Free Tier's price"
+  ],
+  "control": [
+   "edit 0: find 'Pro Monthly\\n$24/month' is not in the page HTML verbatim",
+   "edit 0: says $24 for Free Tier, which is not Free Tier's price"
+  ]
+ },
+ "accepted": false
+}

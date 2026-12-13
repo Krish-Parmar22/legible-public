@@ -1,0 +1,25 @@
+{
+  "name": "@legible/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Legible MCP servers: per-store Whop MCP and Bilt record-and-replay MCP",
+  "scripts": {
+    "dev": "node src/dev.ts",
+    "test": "node --test test/*.test.ts",
+    "smoke": "node test/live-smoke.ts",
+    "smoke:resolve": "node test/live-resolve.ts",
+    "trial:coupon": "node scripts/trial-coupon.ts",
+    "trial:bilt-flow": "node scripts/trial-bilt-flow.ts",
+    "demo:bilt": "node demo/bilt/server.ts",
+    "trial:bilt-points": "node scripts/trial-bilt-points.ts"
+  },
+  "engines": {
+    "node": ">=23.6"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@netlify/blobs": "^8.2.0",
+    "zod": "^4.0.0"
+  }
+}

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* Tokens from docs/design-system.md (the deployed site): near-black, off-white text, one orange accent. */
+:root {
+  --bg: #141415;
+  --card: #19191b;
+  --raised: #232325;
+  --line: rgb(237 237 237 / .08);
+  --line2: rgb(237 237 237 / .14);
+  --text: #ededed;
+  --text2: #a1a1a6;
+  --muted: #85858b;
+  --accent: #ff8a3d;
+  --ok: #4cc38a;
+  --err: #e5484d;
+  --warn: #e2a336;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-line2: var(--line2);
+  --color-text: var(--text);
+  --color-text2: var(--text2);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-ok: var(--ok);
+  --color-err: var(--err);
+  --color-warn: var(--warn);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 20px;
+  overflow: hidden;
+}
+
+/* One surface: a flat card with a hairline. Depth comes from the surface step, not from shadows or glows. */
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.label { font-size: 12px; line-height: 16px; color: var(--muted); }
+.fig { font-family: var(--font-mono), ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+
+/* Buttons share one height and radius. */
+.btn { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line2);
+       font-size: 12px; line-height: 16px; color: var(--text2); cursor: pointer;
+       transition: color 160ms var(--ease), border-color 160ms var(--ease), background-color 160ms var(--ease); }
+.btn:hover { color: var(--text); border-color: rgb(237 237 237 / .28); }
+.btn:active { transform: scale(.98); }
+.btn:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #141415; font-weight: 500; }
+.btn-primary:hover { color: #141415; border-color: var(--accent); background: #ff9a57; }
+
+/* The one loading mark. */
+.spinner { width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--line2); border-top-color: var(--accent); animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* The step that is running right now. */
+.live-dot { animation: live 1.6s ease-in-out infinite; }
+@keyframes live { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+
+@media (prefers-reduced-motion: reduce) { .spinner, .live-dot { animation: none; } }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--line2); border-radius: 2px; }

@@ -1,0 +1,56 @@
+node_modules/
+.next/
+.netlify/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Bilt recordings hold real member data: never commit
+*cassette*.json
+*.writes.jsonl
+*.gateway.jsonl
+# ad test: exported visitor events and analysis outputs stay local
+adtest/data/
+
+# loop and benchmark test output (local runs, trajectories)
+test_output/
+loop_out/
+
+# the published folder, assembled by `npm run build -w @legible/site` (see mcp/netlify.toml)
+mcp/site/
+
+# Agent tooling: worktrees, local settings, launch configs
+.claude/
+.codex/auth.json
+# Third-party documents we may not redistribute (the Bilt organizers' track guide)
+docs/source/
+# Caches and build output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.turbo/
+dist/
+build/
+!adtest/site/build/
+*.tsbuildinfo
+coverage/
+.modal/
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+secrets.*
+credentials*.json
+.env.bilt-tokens
+# Bilt member data
+bilt-cassette*.json
+CLAUDE.md
+AGENTS.md
+POLLY_LOOK_HERE.md
+docs/chat-history.md
+docs/plans.md
+docs/plans/

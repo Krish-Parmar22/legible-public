@@ -1,0 +1,37 @@
+{
+ "task_id": "designforge-pro/team-seats-upfront",
+ "store": "designforge-pro",
+ "fact_family": "seats",
+ "written": "2026-12-13 02:34",
+ "writer_model": "Qwen/Qwen2.5-32B-Instruct",
+ "failure_class": "Visitors who needed a plan that covers a certain number of team seats did not reach a checkout (tool_error x10) in 10 of 10 visits; the plan that fits them is Pro Monthly.",
+ "writer_saw": {
+  "failure_class": "Visitors who needed a plan that covers a certain number of team seats did not reach a checkout (tool_error x10) in 10 of 10 visits; the plan that fits them is Pro Monthly.",
+  "page_outline_chars": 1148,
+  "traces": 6,
+  "task_prompt": "never shown"
+ },
+ "page_sha256": "7b028d9e8c19cb2ad30a89c6d3215bcbb02c6db9f6e140959c52dbb5812409ff",
+ "fix": [
+  {
+   "find": "The full asset library with a commercial-use license, month to month.",
+   "replace": "The full asset library with a commercial-use license, month to month, includes 3 team seats.",
+   "count": 2
+  }
+ ],
+ "control": [
+  {
+   "find": "The full asset library with a commercial-use license, month to month.",
+   "replace": "The full asset library with a commercial-use license, month to month, with Figma, SVG and PNG files.",
+   "count": 2
+  }
+ ],
+ "diagnosis": "Visitors fail because the number of team seats included in each plan is not immediately visible, leading to confusion.",
+ "why_visible_and_useful_to_people": "This change makes the number of team seats clear, helping visitors choose the right plan.",
+ "attempts": 2,
+ "checks": {
+  "fix": [],
+  "control": []
+ },
+ "accepted": true
+}
